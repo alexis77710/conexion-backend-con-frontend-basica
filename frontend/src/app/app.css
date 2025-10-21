@@ -1,0 +1,45 @@
+/* Fondo rojo suave para toda la app */
+body {
+  background-color: #ffe5e5;
+  color: #b30000;
+  font-family: Arial, sans-serif;
+}
+
+/* Encabezados en rojo fuerte */
+h1, h2, h3 {
+  color: #d1001f;
+}
+
+/* Botón con estilo rojo */
+button {
+  background-color: #d1001f;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #b30000;
+}
+
+/* Tarjetas con borde rojo */
+.card {
+  border: 2px solid #d1001f;
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+/* Enlaces en rojo */
+a {
+  color: #d1001f;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
